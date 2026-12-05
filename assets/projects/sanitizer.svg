@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Sphere of connected nodes dissolving into note cards">
+  <defs>
+    <radialGradient id="glow" cx="30%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#12305a"/>
+      <stop offset="100%" stop-color="#05070b"/>
+    </radialGradient>
+    <linearGradient id="fil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7fd8ff" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity=".5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <g stroke="url(#fil)" stroke-width="1.6" opacity=".85" fill="none">
+    <circle cx="340" cy="360" r="200"/>
+    <circle cx="340" cy="360" r="140" transform="rotate(-18 340 360)"/>
+    <ellipse cx="340" cy="360" rx="230" ry="80" transform="rotate(-24 340 360)"/>
+  </g>
+  <g fill="#7fd8ff">
+    <circle cx="340" cy="160" r="7"/><circle cx="180" cy="280" r="5"/>
+    <circle cx="500" cy="260" r="6"/><circle cx="240" cy="480" r="5"/>
+    <circle cx="470" cy="470" r="7"/><circle cx="340" cy="360" r="9" fill="#9fecff"/>
+    <circle cx="140" cy="390" r="4"/><circle cx="520" cy="370" r="4"/>
+  </g>
+  <g stroke="#7fd8ff" stroke-width="1.2" opacity=".6">
+    <line x1="340" y1="160" x2="340" y2="360"/><line x1="180" y1="280" x2="340" y2="360"/>
+    <line x1="500" y1="260" x2="340" y2="360"/><line x1="240" y1="480" x2="340" y2="360"/>
+    <line x1="470" y1="470" x2="340" y2="360"/><line x1="500" y1="260" x2="470" y2="470"/>
+  </g>
+  <g opacity=".9">
+    <g transform="translate(660,150) skewY(-4)">
+      <rect width="330" height="88" rx="8" fill="#0b0f17" stroke="#1c2536"/>
+      <rect x="18" y="24" width="180" height="8" rx="4" fill="#7fd8ff" opacity=".85"/>
+      <rect x="18" y="44" width="290" height="5" rx="2.5" fill="#2c3a52"/>
+      <rect x="18" y="58" width="250" height="5" rx="2.5" fill="#2c3a52"/>
+    </g>
+    <g transform="translate(760,290) skewY(-4)">
+      <rect width="330" height="88" rx="8" fill="#0b0f17" stroke="#1c2536"/>
+      <rect x="18" y="24" width="150" height="8" rx="4" fill="#6d4aff" opacity=".85"/>
+      <rect x="18" y="44" width="290" height="5" rx="2.5" fill="#2c3a52"/>
+      <rect x="18" y="58" width="230" height="5" rx="2.5" fill="#2c3a52"/>
+    </g>
+    <g transform="translate(700,430) skewY(-4)">
+      <rect width="330" height="88" rx="8" fill="#0b0f17" stroke="#1c2536"/>
+      <rect x="18" y="24" width="200" height="8" rx="4" fill="#5be49b" opacity=".85"/>
+      <rect x="18" y="44" width="280" height="5" rx="2.5" fill="#2c3a52"/>
+      <rect x="18" y="58" width="240" height="5" rx="2.5" fill="#2c3a52"/>
+    </g>
+    <g transform="translate(820,570) skewY(-4)">
+      <rect width="290" height="76" rx="8" fill="#0b0f17" stroke="#1c2536"/>
+      <rect x="18" y="22" width="130" height="7" rx="3.5" fill="#ffb454" opacity=".85"/>
+      <rect x="18" y="40" width="250" height="5" rx="2.5" fill="#2c3a52"/>
+    </g>
+  </g>
+  <g stroke="#7fd8ff" stroke-width="1.4" stroke-dasharray="3 9" opacity=".8">
+    <path d="M560 300 C 610 280, 620 230, 665 205"/>
+    <path d="M540 420 C 610 420, 640 380, 720 340"/>
+    <path d="M520 500 C 600 510, 640 500, 705 480"/>
+  </g>
+  <g font-family="'IBM Plex Mono',monospace" fill="#8b98ad" font-size="17" letter-spacing="2">
+    <text x="70" y="680">SPHERE → NOTES</text>
+    <text x="70" y="706" fill="#5a6b85" font-size="14">LOCAL CONVERT · NO UPLOAD</text>
+  </g>
+</svg>
