@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <!-- background -->
+  <rect width="1200" height="750" fill="#0b0d10"/>
+
+  <!-- terminal window -->
+  <rect x="140" y="120" width="920" height="470" rx="14" fill="#12151a" stroke="#232830" stroke-width="2"/>
+  <!-- title bar -->
+  <rect x="140" y="120" width="920" height="46" rx="14" fill="#181c23"/>
+  <rect x="140" y="150" width="920" height="16" fill="#181c23"/>
+  <circle cx="172" cy="143" r="7" fill="#e5484d"/>
+  <circle cx="196" cy="143" r="7" fill="#f5a623"/>
+  <circle cx="220" cy="143" r="7" fill="#3fb27f"/>
+  <text x="600" y="148" text-anchor="middle" fill="#5b6270" font-family="monospace" font-size="17">trashpanda@station:~</text>
+
+  <!-- dashboard lines -->
+  <text x="176" y="216" fill="#6d4aff" font-family="monospace" font-size="21" font-weight="bold">TRASHPANDA — session 4 LIVE  |  personality: cheapskate</text>
+  <rect x="176" y="232" width="848" height="2" fill="#232830"/>
+
+  <text x="176" y="276" fill="#e8e6df" font-family="monospace" font-size="21"> lifetime queries :      23</text>
+  <text x="176" y="306" fill="#e8e6df" font-family="monospace" font-size="21">   google         :       9  [####......]  39%</text>
+  <text x="176" y="336" fill="#e8e6df" font-family="monospace" font-size="21">   bing           :      10  [####......]  43%</text>
+  <text x="176" y="366" fill="#e8e6df" font-family="monospace" font-size="21">   duckduckgo     :       4  [##........]  17%</text>
+  <text x="176" y="396" fill="#e8e6df" font-family="monospace" font-size="21"> browse visits    :       8</text>
+  <text x="176" y="426" fill="#e8e6df" font-family="monospace" font-size="21"> sessions run     :       4</text>
+
+  <!-- cursor line -->
+  <text x="176" y="470" fill="#3fb27f" font-family="monospace" font-size="21">&gt; next action in 128s ...</text>
+  <rect x="176" y="480" width="11" height="21" fill="#3fb27f" opacity="0.85"/>
+
+  <!-- raccoon mascot peeking from bottom-right corner of terminal -->
+  <!-- ears -->
+  <path d="M 828 560 L 848 498 L 892 536 Z" fill="#232830"/>
+  <path d="M 972 552 L 968 490 L 916 522 Z" fill="#232830"/>
+  <!-- head -->
+  <ellipse cx="900" cy="620" rx="86" ry="66" fill="#2b303a"/>
+  <!-- mask -->
+  <ellipse cx="900" cy="606" rx="74" ry="34" fill="#12151a"/>
+  <!-- eyes -->
+  <ellipse cx="872" cy="606" rx="17" ry="20" fill="#f2f0e9"/>
+  <ellipse cx="928" cy="606" rx="17" ry="20" fill="#f2f0e9"/>
+  <circle cx="874" cy="610" r="7" fill="#0b0d10"/>
+  <circle cx="926" cy="610" r="7" fill="#0b0d10"/>
+  <!-- snout -->
+  <ellipse cx="900" cy="648" rx="16" ry="11" fill="#12151a"/>
+  <!-- paw on terminal edge -->
+  <ellipse cx="838" cy="586" rx="22" ry="16" fill="#2b303a" transform="rotate(-18 838 586)"/>
+
+  <!-- confetti sparks -->
+  <rect x="112" y="196" width="14" height="14" fill="#6d4aff" transform="rotate(20 119 203)"/>
+  <rect x="1082" y="256" width="12" height="12" fill="#3fb27f" transform="rotate(-15 1088 262)"/>
+  <rect x="1104" y="512" width="16" height="16" fill="#f2f0e9" transform="rotate(30 1112 520)"/>
+  <rect x="96" y="470" width="12" height="12" fill="#c9b8ff" transform="rotate(45 102 476)"/>
+</svg>
