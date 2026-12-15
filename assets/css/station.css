@@ -280,7 +280,7 @@ button {
   inset: 0;
   z-index: 0;
   overflow: hidden;
-  background: #020408 url("../station/gallifrey-station.svg") 68% center / cover no-repeat;
+  background: #020408 url("../station/gallifrey-station.webp") 68% center / cover no-repeat;
 }
 
 .hero-media video,
