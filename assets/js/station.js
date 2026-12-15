@@ -77,7 +77,7 @@
   };
 
   const manageVideo = () => {
-    if (!video) return;
+    if (!video || video.tagName !== "VIDEO") return;
     if (reduceMotion.matches) {
       video.pause();
       return;
@@ -116,7 +116,7 @@
     }
   });
 
-  if (hero && video && "IntersectionObserver" in window) {
+  if (hero && video && video.tagName === "VIDEO" && "IntersectionObserver" in window) {
     const videoObserver = new IntersectionObserver(([entry]) => {
       if (reduceMotion.matches) return;
       if (entry.isIntersecting) {
