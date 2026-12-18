@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+  <title id="t">Ergonomics and You accessibility rebuild</title>
+  <desc id="d">Left card lists four audit findings with strikethroughs: no h1, ten h1 tags, filename alt text, 1.00:1 contrast trap. Right card lists the fixes: real headings, descriptive alt text, 8.4 to 1 contrast, visible focus.</desc>
+  <rect width="1200" height="750" fill="#101319"/>
+  <rect x="60" y="60" width="500" height="630" rx="18" fill="#1a2030" stroke="#3a4763" stroke-width="2"/>
+  <rect x="640" y="60" width="500" height="630" rx="18" fill="#1a2030" stroke="#6d4aff" stroke-width="3"/>
+  <text x="110" y="130" font-family="Arial" font-size="30" font-weight="bold" fill="#aebadb">BEFORE — audit findings</text>
+  <g font-family="Arial" font-size="26" fill="#dfe6f7">
+    <text x="110" y="200">No h1 on /contact</text><line x1="110" y1="208" x2="360" y2="208" stroke="#ff5470" stroke-width="3"/>
+    <text x="110" y="280">Ten h1 tags on /blog</text><line x1="110" y1="288" x2="345" y2="288" stroke="#ff5470" stroke-width="3"/>
+    <text x="110" y="360">alt=&quot;filename.jpg&quot;</text><line x1="110" y1="368" x2="330" y2="368" stroke="#ff5470" stroke-width="3"/>
+    <text x="110" y="440">Cream-on-white trap (1.0:1)</text><line x1="110" y1="448" x2="500" y2="448" stroke="#ff5470" stroke-width="3"/>
+    <text x="110" y="520">Prices marked as headings</text><line x1="110" y1="528" x2="420" y2="528" stroke="#ff5470" stroke-width="3"/>
+    <text x="110" y="600">No visible focus indicators</text><line x1="110" y1="608" x2="450" y2="608" stroke="#ff5470" stroke-width="3"/>
+  </g>
+  <text x="690" y="130" font-family="Arial" font-size="30" font-weight="bold" fill="#8b78ff">AFTER — rebuilt, WCAG 2.2 AA</text>
+  <g font-family="Arial" font-size="26" fill="#eef1fb">
+    <text x="690" y="200">&#10003; One h1 per page</text>
+    <text x="690" y="280">&#10003; Sequential heading levels</text>
+    <text x="690" y="360">&#10003; Descriptive alt text</text>
+    <text x="690" y="440">&#10003; All pairs &#8805; 4.5:1 (computed)</text>
+    <text x="690" y="520">&#10003; Visible focus + skip link</text>
+    <text x="690" y="600">&#10003; Labeled form, honeypot, no SMS</text>
+  </g>
+</svg>
